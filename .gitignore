@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+*.spec
+*.apk
+*.html
+*.zip
+*_decompiled/
+jadx/
+scan.py
+connect.py
+*_log*.txt
+app_errors.txt
+concert_*.txt
+.claude/

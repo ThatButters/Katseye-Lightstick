@@ -1,0 +1,4 @@
+bleak>=0.21.0
+numpy>=1.24.0
+PyAudioWPatch>=0.2.12
+customtkinter>=5.2.0
